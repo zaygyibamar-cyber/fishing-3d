@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ultimate 3D Fishing</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HUD -->
+<div id="hud">
+
+  <div id="topBar">
+    <div id="levelDisplay">Level 1</div>
+    <div id="xpDisplay">XP: 0</div>
+    <div id="moneyDisplay">Money: 0$</div>
+  </div>
+
+  <div class="bar energyBar">
+    <div id="energyFill"></div>
+  </div>
+
+  <div class="bar tensionBar">
+    <div id="tensionFill"></div>
+  </div>
+
+  <div id="inventoryPanel">
+    <h3>Inventory</h3>
+    <ul id="inventoryList"></ul>
+    <button id="sellBtn">Sell All</button>
+  </div>
+
+  <div id="upgradePanel">
+    <h3>Upgrades</h3>
+    <button id="rodUpgrade">Upgrade Rod (100$)</button>
+    <button id="energyUpgrade">Upgrade Energy (150$)</button>
+  </div>
+
+  <div id="bossAlert"> BOSS FISH APPEARED!</div>
+
+</div>
+
+<!-- SOUND SYSTEM -->
+<audio id="rainSound" src="rain.mp3" loop></audio>
+<audio id="windSound" src="wind.mp3" loop></audio>
+<audio id="waterSound" src="water.mp3" loop></audio>
+<audio id="bossSound" src="boss.mp3"></audio>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
